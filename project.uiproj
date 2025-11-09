@@ -1,0 +1,6 @@
+{
+  "Name": "S.4.8",
+  "ProjectType": "Process",
+  "Description": "Try catch",
+  "MainFile": "Main.xaml"
+}
